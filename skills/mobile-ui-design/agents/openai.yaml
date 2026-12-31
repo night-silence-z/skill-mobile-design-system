@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动端 UI 与交互设计"
+  short_description: "设计和审查 App、小程序与 H5 的布局、触控、动效和适配"
+  default_prompt: "请用 $mobile-ui-design，根据当前页面任务和已有设计，检查移动端的排版、触控、适配与交互反馈。"
