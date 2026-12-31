@@ -11,10 +11,10 @@
 **使用 [Skills CLI](https://github.com/vercel-labs/skills)**，在目标项目目录运行以下命令，按提示选择客户端及安装范围。
 
 ```bash
-npx skills add night-silence-z/mobile-design-system --skill mobile-design-system
+npx skills add night-silence-z/skill-mobile-design-system --skill mobile-design-system
 ```
 
-**手动安装到 Codex**　[下载仓库 ZIP](https://github.com/night-silence-z/mobile-design-system/archive/refs/heads/main.zip) 并解压，将 [skills/mobile-design-system](skills/mobile-design-system/) 整个文件夹复制到项目的 `.agents/skills/`。最终应能找到 `.agents/skills/mobile-design-system/SKILL.md`。如果已有同名技能，先比较本地改动。其他客户端按各自的技能目录安装，保留文件夹内部结构。
+**手动安装到 Codex**　[下载仓库 ZIP](https://github.com/night-silence-z/skill-mobile-design-system/archive/refs/heads/main.zip) 并解压，将 [skills/mobile-design-system](skills/mobile-design-system/) 整个文件夹复制到项目的 `.agents/skills/`。最终应能找到 `.agents/skills/mobile-design-system/SKILL.md`。如果已有同名技能，先比较本地改动。其他客户端按各自的技能目录安装，保留文件夹内部结构。
 
 ## 试一试
 
