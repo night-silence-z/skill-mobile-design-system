@@ -1,0 +1,94 @@
+{
+  "scope": "中文手机 Web 信息与工具页的可选起稿值。单位 CSS px，范围为试排区间；主题角色由项目绑定。",
+  "spacing": {
+    "related": 4,
+    "controls": 8,
+    "group": 16,
+    "section": 24
+  },
+  "layout": {
+    "gutter": 16,
+    "compactGutter": 12,
+    "containerInset": 12
+  },
+  "typography": {
+    "caption": [12, 18, 400],
+    "secondaryAction": [13, 20, 500],
+    "body": [14, 22, 400],
+    "denseBody": [14, 20, 400],
+    "itemTitle": [16, 24, 600],
+    "sectionTitle": [18, 26, 600]
+  },
+  "size": {
+    "touchTarget": 44,
+    "primaryActionMinHeight": 44,
+    "formActionMinHeight": 48
+  },
+  "icon": {
+    "inline": 16,
+    "search": 18,
+    "navigation": 24
+  },
+  "trialRanges": {
+    "gutter": [12, 16],
+    "containerInset": [12, 16],
+    "related": [4, 6],
+    "controls": [8, 12],
+    "group": [16, 24],
+    "bodyLineHeight": [20, 22],
+    "sectionTitleSize": [16, 18],
+    "primaryActionMinHeight": [44, 48]
+  },
+  "themeRoles": {
+    "color": [
+      "canvas",
+      "surface",
+      "text",
+      "secondaryText",
+      "divider",
+      "accent",
+      "onAccent",
+      "selected",
+      "focus",
+      "success",
+      "warning",
+      "error",
+      "disabled",
+      "scrim"
+    ],
+    "radius": [
+      "control",
+      "container",
+      "sheet"
+    ],
+    "border": [
+      "subtle",
+      "selected",
+      "focus"
+    ],
+    "shadow": [
+      "floating",
+      "modal"
+    ]
+  },
+  "layerOrder": [
+    "content",
+    "sticky",
+    "floating",
+    "scrim",
+    "modal",
+    "localNotice"
+  ],
+  "safeArea": {
+    "owner": "one per edge",
+    "extraGap": "gap + unhandledInset",
+    "minimumGap": "max(gap, unhandledInset)"
+  },
+  "reviewWidths": [
+    320,
+    360,
+    375,
+    390,
+    430
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "unit": "ms",
+  "scope": "按动作择用的样本，非全局速度。曲线用 CSS 语法。位移为 CSS px 或自身比例。未给出的方向需单独设计。",
+  "samples": {
+    "press": {
+      "duration": 100,
+      "easing": "ease",
+      "property": "background-color or inner scale"
+    },
+    "switch": {
+      "duration": 140,
+      "easing": "ease-out",
+      "property": "thumb translateX"
+    },
+    "local": {
+      "duration": 160,
+      "easing": "ease-out",
+      "property": "local state"
+    },
+    "swapOut": {
+      "duration": 100,
+      "easing": "ease-in",
+      "toScale": 0.97
+    },
+    "swapIn": {
+      "duration": 180,
+      "easing": "ease-out",
+      "fromScale": 0.97
+    },
+    "fieldIn": {
+      "duration": 180,
+      "easing": "cubic-bezier(.2,.8,.3,1)",
+      "fromY": 26,
+      "fromOpacity": 0.6
+    },
+    "menuIn": {
+      "duration": 220,
+      "easing": "cubic-bezier(.2,.8,.25,1)",
+      "fromY": "100%"
+    },
+    "sheetIn": {
+      "duration": 240,
+      "easing": "cubic-bezier(.2,.75,.25,1)",
+      "fromY": "100%"
+    },
+    "sheetOut": {
+      "duration": 140,
+      "easing": "ease-in",
+      "toY": "100%"
+    },
+    "drawerIn": {
+      "duration": 280,
+      "easing": "cubic-bezier(.2,.8,.2,1)",
+      "fromX": "-100%"
+    },
+    "drawerOut": {
+      "duration": 190,
+      "easing": "cubic-bezier(.4,0,.8,.45)",
+      "toX": "-100%"
+    },
+    "scrimIn": {
+      "duration": 260,
+      "easing": "ease-out",
+      "fromOpacity": 0
+    },
+    "scrimOut": {
+      "duration": 190,
+      "easing": "ease-in",
+      "toOpacity": 0
+    },
+    "noticeIn": {
+      "duration": 160,
+      "easing": "cubic-bezier(.16,1,.3,1)",
+      "fromY": 6,
+      "fromOpacity": 0,
+      "opacityEasing": "ease"
+    },
+    "resultIn": {
+      "duration": 180,
+      "easing": "ease-out",
+      "fromOpacity": 0
+    },
+    "carouselSettle": {
+      "duration": 280
+    },
+    "chartFirst": {
+      "duration": 350
+    },
+    "chartUpdate": {
+      "duration": 250
+    },
+    "noticeOut": {
+      "duration": 160,
+      "easing": "cubic-bezier(.16,1,.3,1)",
+      "toY": 6,
+      "toOpacity": 0,
+      "opacityEasing": "ease"
+    },
+    "inputExpand": {
+      "duration": 160,
+      "easing": "ease-out",
+      "property": "grid row: 0 to measured content height"
+    },
+    "sendSlot": {
+      "duration": 160,
+      "easing": "ease-out",
+      "property": "inline size: 0 to reserved width"
+    },
+    "sendFade": {
+      "duration": 150,
+      "easing": "ease-out",
+      "fromOpacity": 0,
+      "toOpacity": 1
+    },
+    "editorIn": {
+      "duration": 180,
+      "easing": "cubic-bezier(.16,1,.3,1)",
+      "fromY": 12,
+      "fromOpacity": 0.97
+    },
+    "insertHighlight": {
+      "duration": 950,
+      "easing": "ease-out",
+      "property": "background-color to transparent",
+      "iterations": 1
+    },
+    "progressCompactOut": {
+      "duration": 280,
+      "easing": "cubic-bezier(.3,0,.2,1)",
+      "opacity": [
+        1,
+        0.12,
+        0
+      ],
+      "offsets": [
+        0,
+        0.5,
+        1
+      ]
+    },
+    "progressExpandedOut": {
+      "duration": 360,
+      "easing": "cubic-bezier(.3,0,.2,1)",
+      "opacity": [
+        1,
+        0.12,
+        0
+      ],
+      "offsets": [
+        0,
+        0.5,
+        1
+      ]
+    }
+  },
+  "dwell": {
+    "notice": 2300
+  },
+  "reduced": {
+    "spatialDuration": 0,
+    "autoAdvance": false,
+    "keepStatus": true,
+    "cancelInFlight": true,
+    "keepReceipt": true
+  },
+  "patterns": {
+    "sendReveal": {
+      "parallel": [
+        "sendSlot",
+        "sendFade"
+      ]
+    },
+    "progressToResult": {
+      "trigger": "resultReady",
+      "outByState": {
+        "compact": "progressCompactOut",
+        "expanded": "progressExpandedOut"
+      },
+      "in": "resultIn",
+      "inDelay": 100,
+      "reducedDelay": 0
+    },
+    "statusSweep": {
+      "optional": true,
+      "scope": "short single line, LTR",
+      "period": 3000,
+      "peakY": -1.1,
+      "glyphEasing": "ease-in-out",
+      "sweepEasing": "linear",
+      "strengthOffsets": [
+        0,
+        0.14,
+        0.86,
+        1
+      ],
+      "strength": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "minMargin": 8,
+      "marginWidthDivisor": 12,
+      "fallback": "static text"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动端通用设计规范"
+  short_description: "为移动端页面和交互原型提供布局、排版、触控与验收规范，保留各项目的视觉风格"
+  default_prompt: "请用 $mobile-design-system，根据当前页面任务和已有设计，检查移动端的排版、触控、适配与交互反馈。"
